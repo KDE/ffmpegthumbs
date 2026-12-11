@@ -74,7 +74,6 @@ kconfig_add_kcfg_files(ffmpegthumbs ffmpegthumbnailersettings5.kcfgc)
 target_link_libraries(ffmpegthumbs
     Qt::Core
     Qt::Gui
-    KF6::KIOCore
     KF6::KIOGui
     KF6::ConfigCore
     KF6::ConfigGui

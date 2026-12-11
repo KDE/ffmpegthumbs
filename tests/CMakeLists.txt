@@ -24,7 +24,6 @@ target_include_directories(ffmpegthumbtest PRIVATE ..)
 target_link_libraries(ffmpegthumbtest
     Qt::Core
     Qt::Gui
-    KF6::KIOCore
     KF6::KIOGui
     KF6::ConfigCore
     KF6::ConfigGui
